@@ -1,0 +1,21 @@
+#include <stdio.h>
+
+struct Student
+{
+    int id;
+    char name[20];
+};
+
+void display(struct Student s)
+{
+    printf("%d %s", s.id, s.name);
+}
+
+int main()
+{
+    struct Student s = {1, "Sai"};
+
+    display(s);
+
+    return 0;
+}
