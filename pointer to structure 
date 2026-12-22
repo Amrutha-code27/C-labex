@@ -1,0 +1,17 @@
+#include <stdio.h>
+
+struct Student
+{
+    int id;
+    char name[20];
+};
+
+int main()
+{
+    struct Student s = {1, "Naga"};
+    struct Student *p = &s;
+
+    printf("%d %s", p->id, p->name);
+
+    return 0;
+}
