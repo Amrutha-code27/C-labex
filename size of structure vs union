@@ -1,0 +1,21 @@
+#include <stdio.h>
+
+struct S
+{
+    int i;
+    float f;
+};
+
+union U
+{
+    int i;
+    float f;
+};
+
+int main()
+{
+    printf("Size of Structure = %zu\n", sizeof(struct S));
+    printf("Size of Union = %zu", sizeof(union U));
+
+    return 0;
+}
