@@ -1,0 +1,10 @@
+#include <stdio.h>
+void ref(int * x){*x=20;}
+
+int main() 
+{  
+    int a=10;
+    ref(&a);
+    printf("a=%d",a);
+    return 0;
+}
