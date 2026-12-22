@@ -1,0 +1,15 @@
+#include <stdio.h>
+
+void hello()
+{
+    printf("Hello World");
+}
+
+int main()
+{
+    void (*fp)() = hello;
+
+    fp();
+
+    return 0;
+}
