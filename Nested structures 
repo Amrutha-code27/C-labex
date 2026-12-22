@@ -1,0 +1,14 @@
+#include <stdio.h>
+
+struct Address{char city[20];};
+
+struct Student{int id;struct Address addr;};
+
+int main()
+{
+    struct Student s = {1, {"Vijayawada"}};
+
+    printf(" %d %s", s.id,s.addr.city);
+
+    return 0;
+}
