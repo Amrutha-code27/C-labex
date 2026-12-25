@@ -1,0 +1,12 @@
+#include<stdio.h>
+int main()
+{
+    int a=10,b=25,c=15;
+    if(a>b&&a>c)
+        printf("%d is larger",a);
+    else if(b>c)
+        printf("%d is larger",b);
+    else 
+        printf("%d is larger",c);
+     return 0;
+}
